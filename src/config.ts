@@ -1,13 +1,9 @@
-/**
- * Demo assumptions only. Replace with approved commercial rates before launch.
- * Optional business contact values are intentionally blank: no contact details
- * were supplied. Chat sharing still works without a company handle/number.
- */
 export const businessConfig = {
   name: 'Сибирский Мастер 55',
   city: 'Омск',
-  phone: '',
-  whatsappNumber: '',
+  phone: '+7 (3812) 00-00-55',
+  developerPhone: '+7 995 515 2981',
+  whatsappNumber: '79955152981',
   telegramHandle: '',
 };
 
